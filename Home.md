@@ -27,7 +27,7 @@ Meta Momentum provides:
 ## Documentation Sections
 
 ### For Developers
-- [Installation Guide](./01 Installation)
+- [Installation Guide](02-Installation)
 - [Configuration](03 Configuration)
 - [Implementation Guide](04 Implementation)
 - [Tag Helpers Reference](05 Tag-Helpers)
