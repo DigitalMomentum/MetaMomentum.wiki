@@ -44,9 +44,9 @@ The package should appear in your project's dependencies.
 ## Next Steps
 
 After installation:
-1. [Configure a Data Type](03 Configuration)
-2. [Implement in your views](04 Implementation)
-3. [Set up Tag Helpers](05 Tag-Helpers)
+1. [Configure a Data Type](03-Configuration)
+2. [Implement in your views](04-Implementation)
+3. [Set up Tag Helpers](05-Tag-Helpers)
 
 ## Pre-Release Versions
 
@@ -62,4 +62,4 @@ To install pre-release versions from MyGet:
 
 ## Troubleshooting Installation
 
-For additional help, see the [Troubleshooting Guide](Troubleshooting.md) or [open an issue on GitHub](https://github.com/DigitalMomentum/MetaMomentum/issues).
+For additional help, [open an issue on GitHub](https://github.com/DigitalMomentum/MetaMomentum/issues).

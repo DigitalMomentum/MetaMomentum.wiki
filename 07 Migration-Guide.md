@@ -203,8 +203,8 @@ If you need to rollback to V2.x:
 
 ## Next Steps After Migration
 
-- [Review new Tag Helper options](05 Tag-Helpers)
-- [Update documentation for your team](06 Content-Editor-Guide)
+- [Review new Tag Helper options](05-Tag-Helpers)
+- [Update documentation for your team](06-Content-Editor-Guide)
 - [Test thoroughly on staging](Troubleshooting.md)
 
 ---

@@ -28,18 +28,16 @@ Meta Momentum provides:
 
 ### For Developers
 - [Installation Guide](02-Installation)
-- [Configuration](03 Configuration)
-- [Implementation Guide](04 Implementation)
-- [Tag Helpers Reference](05 Tag-Helpers)
-- [Migration from V2.x](07 Migration-Guide)
+- [Configuration](03-Configuration)
+- [Implementation Guide](04-Implementation)
+- [Tag Helpers Reference](05-Tag-Helpers)
+- [Migration from V2.x](07-Migration-Guide)
 
 ### For Content Editors
-- [Using Meta Momentum](06 Content-Editor-Guide)
-- [SEO Best Practices](SEO-Best-Practices.md)
+- [Using Meta Momentum](06-Content-Editor-Guide)
+
 
 ### Additional Resources
-- [Version History](Version-History.md)
-- [Troubleshooting](Troubleshooting.md)
 - [Contributing](Contributing.md)
 
 ## Quick Start

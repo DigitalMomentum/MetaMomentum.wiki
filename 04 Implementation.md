@@ -153,6 +153,5 @@ See the below example, where siteName and twitterHandle are fields setup on the 
 
 ## Next Steps
 
-- [Learn about all Tag Helper options](05 Tag-Helpers)
-- [Train content editors](06 Content-Editor-Guide)
-- [Review troubleshooting tips](Troubleshooting.md)
+- [Learn about all Tag Helper options](05-Tag-Helpers)
+- [Train content editors](06-Content-Editor-Guide)

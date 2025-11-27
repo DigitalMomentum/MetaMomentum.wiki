@@ -257,8 +257,3 @@ Click to select an image from the Media Library.
 
 ---
 
-## Need Help?
-
-Contact your site administrator or refer to:
-- [SEO Best Practices Guide](SEO-Best-Practices.md)
-- [Troubleshooting Guide](Troubleshooting.md)
