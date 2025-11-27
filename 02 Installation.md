@@ -44,9 +44,9 @@ The package should appear in your project's dependencies.
 ## Next Steps
 
 After installation:
-1. [Configure a Data Type](Configuration.md)
-2. [Implement in your views](Implementation.md)
-3. [Set up Tag Helpers](Tag-Helpers.md)
+1. [Configure a Data Type](03 Configuration)
+2. [Implement in your views](04 Implementation)
+3. [Set up Tag Helpers](05 Tag-Helpers)
 
 ## Pre-Release Versions
 

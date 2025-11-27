@@ -181,6 +181,6 @@ This ensures consistent SEO management across your entire site.
 
 ## Next Steps
 
-- [Implement Tag Helpers in views](Implementation.md)
-- [Learn about Tag Helper options](Tag-Helpers.md)
-- [Train content editors](Content-Editor-Guide.md)
+- [Implement Tag Helpers in views](04 Implementation)
+- [Learn about Tag Helper options](05 Tag-Helpers)
+- [Train content editors](06 Content-Editor-Guide)

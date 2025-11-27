@@ -27,14 +27,14 @@ Meta Momentum provides:
 ## Documentation Sections
 
 ### For Developers
-- [Installation Guide](Installation.md)
-- [Configuration](Configuration.md)
-- [Implementation Guide](Implementation.md)
-- [Tag Helpers Reference](Tag-Helpers.md)
-- [Migration from V2.x](Migration-Guide.md)
+- [Installation Guide](01 Installation)
+- [Configuration](03 Configuration)
+- [Implementation Guide](04 Implementation)
+- [Tag Helpers Reference](05 Tag-Helpers)
+- [Migration from V2.x](07 Migration-Guide)
 
 ### For Content Editors
-- [Using Meta Momentum](Content-Editor-Guide.md)
+- [Using Meta Momentum](06 Content-Editor-Guide)
 - [SEO Best Practices](SEO-Best-Practices.md)
 
 ### Additional Resources
@@ -55,7 +55,7 @@ For developers who want to get started quickly:
 5. Create a MetaMomentum Document Type
 6. Add the document Type with the alias of `searchEngine` to any content nodes that uses the template
 
-See the [Installation Guide](Installation.md) for detailed instructions.
+See the [Installation Guide](01 Installation) for detailed instructions.
 
 ## Support
 

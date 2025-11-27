@@ -210,6 +210,6 @@ You can use different Tag Helpers for fine-grained control:
 
 ## Next Steps
 
-- [View implementation examples](Implementation.md)
-- [Learn about the Content Editor experience](Content-Editor-Guide.md)
+- [View implementation examples](04 Implementation)
+- [Learn about the Content Editor experience](06 Content-Editor-Guide)
 - [Troubleshooting common issues](Troubleshooting.md)
