@@ -38,7 +38,7 @@ Meta Momentum provides:
 
 
 ### Additional Resources
-- [Contributing](Contributing.md)
+- [Contributing](08-Contributing.md)
 
 ## Quick Start
 
