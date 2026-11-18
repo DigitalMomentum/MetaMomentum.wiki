@@ -14,7 +14,8 @@ This guide covers the installation process for Meta Momentum in your Umbraco pro
 |-----------------|----------------------|--------------|
 | 8.x - 13.x      | 1.x - 2.x           | .NET Framework / .NET 5-6   |
 | 14.x - 16.x     | 3.x                 | .NET 8 - 9                  |
-| 17.x            | 3.x                 | .NET 10                     |
+| 17.x            | 17.x                | .NET 10                     |
+| 18.x            | 18.x                | .NET 10                     |
 
 
 
